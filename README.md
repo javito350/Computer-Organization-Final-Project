@@ -1,7 +1,7 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/MRTkOfPD)
 ![Vector art of 200 in hex, subtitle of course: Bare Metal in pale green and printer's black](https://raw.githubusercontent.com/allegheny-college-cmpsc-200-fall-2024/course-materials/media/images/CMPSC%20-%200xC8%20Banner.png)
 
-# ROM-Based 6502 Assembly
+# Course Project
 
 | Date              |           |
 |:------------------|:----------|
@@ -50,7 +50,7 @@ For example, the following outline shows a device taking up a "footprint" of cel
 amount of instructions or additional parts that may fit. More complex devices/programs/explanations require more space, thus reducing the device's available
 memory dedicated to writing other programs.
 
-<img width="988" height="763" alt="Screenshot 2025-12-04 213756" src="https://github.com/user-attachments/assets/ff7c44e0-0d6b-4256-9f66-f15ca84a399c" />
+<img width="988" height="763" alt="Screenshot 2025-12-04 213756" src="https://www.cis.allegheny.edu/sites/dluman/img/ppc-project-image.png" />
 
 ### Some ideas
 
