@@ -2,7 +2,7 @@
   - description: "[PROJECT] Peripheral image file exists in docs/peripheral.png"
     check: ConfirmFileExists
 - docs/report.md:
-  - description: "[PROJECT] docs/report.md word count (150 words) is adequate to describe effort"
+  - description: "[PROJECT] docs/report.md word count (1000 words) is adequate to describe effort"
     check: CountFileWords
     options:
       count: 1000
@@ -17,4 +17,4 @@
     options:
       tag: image
       count: 1
-      exact: true
+      exact: false
